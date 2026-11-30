@@ -37,4 +37,19 @@ public class FlattenMultiLevelList {
             }
         }
     }
+
+    public void solve1(Node head) {
+
+        Node front = head, last = head;
+        while (last.next != null)
+            last = last.next;
+        while (front != null) {
+            if(front.child != null) {
+                last.next = front.child;
+                front.child = null;
+                while(last.next != null) last = last.next;
+            }
+            front = front.next;
+        }
+    }
 }
