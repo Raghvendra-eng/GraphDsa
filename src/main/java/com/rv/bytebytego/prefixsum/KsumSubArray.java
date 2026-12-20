@@ -1,4 +1,4 @@
-package com.rv.bytebytego;
+package com.rv.bytebytego.prefixsum;
 
 import java.util.HashMap;
 import java.util.Map;

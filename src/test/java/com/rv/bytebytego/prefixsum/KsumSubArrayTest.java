@@ -1,4 +1,4 @@
-package com.rv.bytebytego;
+package com.rv.bytebytego.prefixsum;
 
 import org.junit.jupiter.api.Test;
 
